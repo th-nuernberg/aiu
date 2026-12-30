@@ -90,8 +90,8 @@ professional band stays complete.
 Python 3.10 or later.
 
 ```bash
-git clone https://github.com/th-nuernberg/advice-before-understanding
-cd advice-before-understanding
+git clone https://github.com/th-nuernberg/aiu
+cd aiu
 python -m venv .venv && source .venv/bin/activate
 pip install -e .              # measurement, generation with an endpoint
 pip install -e ".[train]"     # adds PEFT, TRL, bitsandbytes for local adapters and training
